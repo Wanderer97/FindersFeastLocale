@@ -138,3 +138,8 @@ msgstr "追只野鹅满场忙！\n我会不停换地方！\n被找到六回就�
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "先别急着刀斧入库！\n这趟差事得找几把才行。\n砍光那片褐色树丛，\n只为这一个幽灵。"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "照着说明书来探索！\n噢，那可真是壮观！\n从底到顶依次找，\n两只手可以互换！"
