@@ -144,3 +144,8 @@ msgstr "いつもよりはずっと控えめ。\n地面に立ってる木の棒�
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "ハチャメチャな追いかけっこ！\nバサバサ、ガーガー、駆け回る！\n6回見つかりゃヘトヘトさ、\n地面にぺたんと座り込む。"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "オノを収めるのはまだ早い！\nいくつか探そう任務のため。\n茶色い林を切りひらこう、\nたったひとりの幽霊のため。"
