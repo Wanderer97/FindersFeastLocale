@@ -135,3 +135,8 @@ msgstr "Her zamankinden uslu,\ntoprağa saplı çubuklar.\nAletim aydınlatır o
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "Ne çılgın bir kovalamaca!\nHer yere uçar, kaçarım!\nAltı kez bulunca beni,\nyorulup yere konarım!"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Baltayı gömme sakın!\nBirkaç tane bul, iş başına!\nKahverengi koruyu temizle,\nbu tek hayaletin hatırına!"
